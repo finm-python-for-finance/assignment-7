@@ -49,12 +49,3 @@ python main.py --data market_data-1.csv --portfolio portfolio_structure-1.json -
 pytest
 ```
 The suite validates rolling metric values, parity between threading/multiprocessing and the sequential baseline, and portfolio aggregation invariants.
-
-## Extending the Assignment
-- Adjust `--window` to profile alternative lookback horizons.
-- Swap in additional CSV files by pointing `--data` to new sources.
-- Expand `portfolio_structure-1.json` with larger books to stress multiprocessing.
-- Add `polars` to observe syntax/performance trade-offs relative to pandas.
-
-## Sharing Results
-Once your benchmarks are complete, capture metrics and visual aids in `performance_report.md` and push to your GitHub repository for TA review (Jenn: `jcolli5158`, Hunter: `hyoung3`).
