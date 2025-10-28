@@ -1,0 +1,36 @@
+{
+  "name": "Main Portfolio",
+  "positions": [
+    {
+      "symbol": "AAPL",
+      "quantity": 120
+    },
+    {
+      "symbol": "MSFT",
+      "quantity": 95
+    }
+  ],
+  "sub_portfolios": [
+    {
+      "name": "Index Holdings",
+      "positions": [
+        {
+          "symbol": "SPY",
+          "quantity": 200
+        }
+      ],
+      "sub_portfolios": [
+        {
+          "name": "Growth Overlay",
+          "positions": [
+            {
+              "symbol": "AAPL",
+              "quantity": 30
+            }
+          ],
+          "sub_portfolios": []
+        }
+      ]
+    }
+  ]
+}
